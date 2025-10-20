@@ -1,0 +1,2 @@
+The code in this directory is derived from [https://github.com/pngwn/MDsveX/tree/main/packages/site/src/components/Rep] (commit 2fe61f9, MIT License).  
+Original copyright remains with the original author(s). For details, see the accompanying LICENSE file.

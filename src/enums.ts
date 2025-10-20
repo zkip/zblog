@@ -1,0 +1,5 @@
+export enum AUTH_CODE {
+	NO_CODE,
+	NO_TOKEN,
+	SERVER_ERR,
+}
